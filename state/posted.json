@@ -39,6 +39,21 @@
         "photo_id": "122191422914954570",
         "date": "2026-11-19"
       }
+    },
+    {
+      "id": "e-make-or-buy",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-11-24",
+      "media_id": "18016847363764178",
+      "permalink": "https://www.instagram.com/p/DgIoFqFlIGi/",
+      "format": "carousel",
+      "type": "erklaerung",
+      "facebook": {
+        "post_id": "761895757006421_122192101322954570",
+        "photo_id": "122192101298954570",
+        "date": "2026-11-24"
+      }
     }
   ]
 }
