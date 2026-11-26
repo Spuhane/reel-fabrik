@@ -54,6 +54,21 @@
         "photo_id": "122192101298954570",
         "date": "2026-11-24"
       }
+    },
+    {
+      "id": "f-roi",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-11-26",
+      "media_id": "18453159379133834",
+      "permalink": "https://www.instagram.com/p/DgNxl29D-h7/",
+      "format": "single",
+      "type": "formel",
+      "facebook": {
+        "post_id": "761895757006421_122192365880954570",
+        "photo_id": "122192365856954570",
+        "date": "2026-11-26"
+      }
     }
   ]
 }
