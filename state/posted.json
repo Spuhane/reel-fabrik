@@ -69,6 +69,22 @@
         "photo_id": "122192365856954570",
         "date": "2026-11-26"
       }
+    },
+    {
+      "id": "a-blackweek40",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-11-29",
+      "media_id": "18098255297682924",
+      "permalink": "https://www.instagram.com/p/DgUghj6m0mv/",
+      "format": "single",
+      "type": "angebot",
+      "facebook": {
+        "post_id": "761895757006421_122192721512954570",
+        "photo_id": "122192721488954570",
+        "date": "2026-11-29"
+      },
+      "note": "Zusaetzlicher Angebotspost (Black Week, 40 %, Code Blackfriday40, bis 06.12.). Banner von Stefan geliefert und freigegeben, nicht aus content/pool/. Reihenfolge des Pools unberuehrt: naechster regulaerer Beitrag bleibt v-skonto-rabatt (order 5)."
     }
   ]
 }
