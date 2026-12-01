@@ -85,6 +85,21 @@
         "date": "2026-11-29"
       },
       "note": "Zusaetzlicher Angebotspost (Black Week, 40 %, Code Blackfriday40, bis 06.12.). Banner von Stefan geliefert und freigegeben, nicht aus content/pool/. Reihenfolge des Pools unberuehrt: naechster regulaerer Beitrag bleibt v-skonto-rabatt (order 5)."
+    },
+    {
+      "id": "v-skonto-rabatt",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-12-01",
+      "media_id": "17965337676255078",
+      "permalink": "https://www.instagram.com/p/DgaplScG-6L/",
+      "format": "single",
+      "type": "verwechslung",
+      "facebook": {
+        "post_id": "761895757006421_122193081002954570",
+        "photo_id": "122193080978954570",
+        "date": "2026-12-01"
+      }
     }
   ]
 }
