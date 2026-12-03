@@ -100,6 +100,21 @@
         "photo_id": "122193080978954570",
         "date": "2026-12-01"
       }
+    },
+    {
+      "id": "q-hq-bm-47",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-12-03",
+      "media_id": "18041893178855495",
+      "permalink": "https://www.instagram.com/p/DgfzQEnmxP6/",
+      "format": "carousel",
+      "type": "quiz",
+      "facebook": {
+        "post_id": "761895757006421_122193345674954570",
+        "photo_id": "122193345650954570",
+        "date": "2026-12-03"
+      }
     }
   ]
 }
