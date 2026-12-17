@@ -161,6 +161,22 @@
         "date": "2026-12-15"
       },
       "note": "Permalink nicht eingetragen: Windsor-Lesezugriff (get_data) wegen Account-Limit im Free-Plan pausiert. Doppelpost-Pruefung stattdessen ueber get_action_history - dort kein Eintrag fuer q-hq-fz-45, letzter Post 10.12.2026."
+    },
+    {
+      "id": "q-hq-ifc-24",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-12-17",
+      "media_id": "18659422858018605",
+      "permalink": null,
+      "format": "carousel",
+      "type": "quiz",
+      "facebook": {
+        "post_id": "761895757006421_122195163812954570",
+        "photo_id": "122195163788954570",
+        "date": "2026-12-17"
+      },
+      "note": "Permalink nicht eingetragen: Windsor-Lesezugriff (get_data) wegen Account-Limit im Free-Plan weiterhin pausiert. Doppelpost-Pruefung ueber get_action_history - dort kein Eintrag fuer q-hq-ifc-24, letzter Post 15.12.2026."
     }
   ]
 }
