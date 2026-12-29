@@ -193,6 +193,22 @@
         "date": "2026-12-22"
       },
       "note": "Permalink nicht eingetragen: Windsor-Lesezugriff (get_data) wegen Account-Limit im Free-Plan weiterhin pausiert. Doppelpost-Pruefung ueber get_action_history - dort kein Eintrag fuer e-kuppelprodukt, letzter Post 17.12.2026."
+    },
+    {
+      "id": "f-breakeven",
+      "brand": "wfw",
+      "account": "fachwirt_schulungen",
+      "date": "2026-12-29",
+      "media_id": "18042110063889782",
+      "permalink": null,
+      "format": "single",
+      "type": "formel",
+      "facebook": {
+        "post_id": "761895757006421_122196669278954570",
+        "photo_id": "122196669254954570",
+        "date": "2026-12-29"
+      },
+      "note": "Permalink nicht eingetragen: Windsor-Lesezugriff (get_data) wegen Account-Limit im Free-Plan weiterhin pausiert. Doppelpost-Pruefung ueber get_action_history - dort kein Eintrag fuer f-breakeven, letzter Post 22.12.2026."
     }
   ]
 }
